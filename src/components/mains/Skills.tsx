@@ -32,11 +32,11 @@ export default function Skills() {
 
                 <div id="main">
                     <ul>
-                        <li> <StyledP><em><b>Programing Language:</b></em> Proficient in Python, Java; Familiar with Rust, SQL, XQuery, JavaScript</StyledP> </li> 
-                        <li> <StyledP><em><b>Frameworks/Libraries:</b></em> Django, Next.js, PyTorch</StyledP> </li>     
-                        <li> <StyledP><em><b>Database:</b></em> SQLite, MangoDB, SQL, XQuery</StyledP> </li>  
-                        <li> <StyledP><em><b>Tools:</b></em> GitHub, GDB, LaTeX, Microsoft Office, Figma, Microsoft Azure</StyledP> </li>
-                        <li> <StyledP><em><b>Languages:</b></em> Fluent in English and Mandarin Chinese; basic communication skills in Spanish. </StyledP> </li> 
+                        <li> <StyledP><em><b>Programing Languages:</b></em> Proficient in Python, Java; Familiar with Rust, SQL, XQuery, JavaScript, TypeScript</StyledP> </li> 
+                        <li> <StyledP><em><b>Frameworks/Libraries:</b></em> Django, Next.js, React, NumPy, Pandas, Matplotlib, PyTorch, TensorFlow</StyledP> </li>     
+                        <li> <StyledP><em><b>Databases:</b></em> SQLite, MongoDB, Postgres, SQLAlchemy, SQL, XQuery</StyledP> </li>  
+                        <li> <StyledP><em><b>Tools:</b></em> GitHub, GDB, LaTeX, Microsoft Office, Figma, Vercel, Microsoft Azure, OpenShift, Docker Desktop</StyledP> </li>
+                        <li> <StyledP><em><b>Languages:</b></em> Fluent in English and Mandarin Chinese; basic communication skills in Spanish </StyledP> </li> 
                     </ul> 
                 </div> 
             </StyledSkills>

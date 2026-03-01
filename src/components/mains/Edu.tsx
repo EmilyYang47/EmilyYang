@@ -38,8 +38,8 @@ export default function Edu() {
 
                     <ul>
                         <li> <StyledP><em><b>Anticipated Graduation:</b></em> May 2026</StyledP> </li> 
-                        <li> <StyledP><em><b>Bachelor of Science in Data Science, with a minor in Computer Science</b></em></StyledP> </li>     
-                        <li> <StyledP><em><b>GPA:</b></em> 3.78/4.00; Dean's List for all semesters completed at BU</StyledP> </li>  
+                        <li> <StyledP><em><b>Bachelor of Science in <u>Data Science</u>, with a minor in <u>Computer Science</u></b></em></StyledP> </li>     
+                        <li> <StyledP><em><b>GPA:</b></em> 3.79/4.00; Dean's List for all semesters completed at BU</StyledP> </li>  
                         <li> <StyledP><em><b>Relevant Course:</b></em></StyledP> 
                             <table> 
                                     <tr>
@@ -47,20 +47,37 @@ export default function Edu() {
                                         <StyledTh><StyledP>CS 210 Computer Systems</StyledP></StyledTh> 
                                     </tr> 
                                     <tr>
-                                        <StyledTh><StyledP>CS 330 Analysis of Algorithms</StyledP></StyledTh> 
                                         <StyledTh><StyledP>DS 310 Data Mechanics</StyledP></StyledTh> 
+                                        <StyledTh><StyledP>CS 330 Analysis of Algorithms</StyledP></StyledTh>                                         
                                     </tr> 
                                     <tr> 
-                                        <StyledTh><StyledP>DS 320 Algorithms for Data Science</StyledP></StyledTh>          
-                                        <StyledTh><StyledP>DS 340 Intro Machine Learning & AI</StyledP></StyledTh> 
+                                        <StyledTh><StyledP>DS 320 Algorithms for Data Science</StyledP></StyledTh>  
+                                        <StyledTh><StyledP>CS 440 Intro to Artificial Intelligence</StyledP></StyledTh>         
                                     </tr> 
                                     <tr>
-                                        <StyledTh><StyledP>CS 440 Intro to Artificial Intelligence</StyledP></StyledTh>         
-                                        <StyledTh><StyledP>DS519 Spark! SE X-Lab Practicum</StyledP></StyledTh> 
+                                        <StyledTh><StyledP>DS 340 Intro Machine Learning and AI</StyledP></StyledTh> 
+                                        <StyledTh><StyledP>CS 412 Full-Stack Application Design and Development</StyledP></StyledTh>        
+                                    </tr> 
+                                    <tr>
+                                        <StyledTh><StyledP>DS 519 Spark! SE X-Lab Practicum</StyledP></StyledTh> 
+                                        <StyledTh><StyledP>DS 542 Deep Learning for Data Science</StyledP></StyledTh>        
                                     </tr> 
                                     <tr> 
-                                        <StyledTh><StyledP>CS 412 Full Stack Software Engineering</StyledP></StyledTh> 
-                                </tr> 
+                                        <StyledTh><StyledP>DS 522 Stochastic Methods Algorithms</StyledP></StyledTh> 
+                                    </tr> 
+                            </table> 
+                        </li>
+
+                        <li> <StyledP><em><b>Courses in Progress:</b></em></StyledP> 
+                            <table> 
+                                    <tr>
+                                        <StyledTh><StyledP>CS 320 Concepts of Programming Languages</StyledP></StyledTh>
+                                        <StyledTh><StyledP>CS 351 Distributed Systems</StyledP></StyledTh> 
+                                    </tr> 
+                                    <tr>
+                                        <StyledTh><StyledP>DS 551 Data Engineering at Scal</StyledP></StyledTh> 
+                                    </tr> 
+
                             </table> 
                         </li>
 

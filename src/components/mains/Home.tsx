@@ -16,9 +16,9 @@ const StyledH2=styled.h2`
     color: rgb(214, 81, 19); 
 `; 
 
-const StyledH4=styled.h4`
-    font-size: calc(2px + 1.5vh); 
-`; 
+// const StyledH4=styled.h4`
+//     font-size: calc(2px + 1.5vh); 
+// `; 
 
 const StyledP=styled.p`
     font-size: calc(2px + 1.9vh); 
@@ -45,17 +45,26 @@ export default function Home() {
                     </div>
 
                     <div id="main-text">
-                        <StyledP> 
-                            I am a rising senor at Boston University majoring in Data Science with a minor in Computer Science. 
-                            I am familiar with multiple programming languages and data structures, and have coursework experience in full-stack development using the Django framework. 
-                            I am also familiar with core machine learning techniques, including linear regression, decision trees, clustering, and neural networks. 
-                            I am seeking internship opportunities where I can apply my technical and analytical skills to real-world problems and contribute to innovative, impact-driven teams. 
-                        </StyledP> 
+                        <StyledP>
+                            Hi! Welcome to my personal website. I am Emily Yang, a senior undergraduate at Boston University majoring in Data Science with a minor in Computer Science. I am passionate about building data-driven solutions, developing scalable applications, and applying machine learning techniques to solve real-world problems. I am currently seeking internship opportunities where I can contribute to innovative and impact-driven teams while continuing to grow as a developer and data scientist.
+                        </StyledP>
+
                         <br/>
+
+                        
+                        <StyledP>
+                            <b>My Contact Information: </b>
+                        </StyledP>
+                        <ul>
+                            <li> <b>Personal Email: </b> yang.emily2017@hotmail.com </li> 
+                            <li> <b>BU Email: </b> eyang4@bu.edu </li> 
+                            <li> <b>LinkedIn: </b> <a href="https://linkedin.com/in/emily-yang-4092442b5" target="_blank" rel="noreferrer"> Emily Yang </a> </li> 
+                            <li> <b>GitHub: </b> <a href="https://github.com/EmilyYang47" target="_blank" rel="noreferrer"> EmilyYang47 </a> </li> 
+                        </ul> 
+
                     </div>
                 </div> 
                 
-                <StyledH4>Welcome to my website, here you will find my <u><em>Educational History</em></u> and my <u><em>Technical Experiences</em></u> , as well as other information that might be of interest to you. </StyledH4> 
             </StyledHome>
         </>
 

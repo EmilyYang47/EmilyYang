@@ -6,7 +6,7 @@ import Home from "./mains/Home.tsx";
 import Edu from "./mains/Edu.tsx";
 import Skills from "./mains/Skills.tsx"; 
 import Projects from "./mains/Projects.tsx";
-import Exp from "./mains/Exp.tsx";
+// import Exp from "./mains/Exp.tsx";
 import Works from "./mains/Works.tsx";
 import styled from "styled-components";
 
@@ -55,10 +55,10 @@ export default function Root(){
                         element={<Projects/>}
                     /> 
 
-                    <Route
+                    {/* <Route
                         path={`/experiences.html`}
                         element={<Exp/>}
-                    /> 
+                    />  */}
 
                     <Route
                         path={`/works.html`}
